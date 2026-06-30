@@ -1,0 +1,16 @@
+# Local data (download via step 1; do not commit FLORES+ text)
+data/
+
+# Local generated outputs (not part of this repo)
+eval_outputs/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets & local env
+.env
+.huggingface/

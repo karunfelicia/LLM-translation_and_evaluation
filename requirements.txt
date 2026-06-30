@@ -1,0 +1,17 @@
+# Steps 1–3
+pandas
+datasets
+huggingface_hub
+requests
+tqdm
+
+# Steps 4–5 (notebook + COMET)
+numpy
+sacrebleu
+sacremoses
+scipy
+scikit-learn
+joblib
+lexicalrichness
+sentence-transformers
+unbabel-comet
